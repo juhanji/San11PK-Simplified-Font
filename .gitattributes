@@ -1,0 +1,18 @@
+# 默认按文本处理、统一 LF
+* text=auto eol=lf
+
+# Windows 脚本保持 CRLF，否则 .bat 可能执行异常
+*.bat   text eol=crlf
+*.ps1   text eol=crlf
+*.txt   text eol=crlf
+*.cmd   text eol=crlf
+
+# 文档统一 LF
+*.md    text eol=lf
+
+# 二进制文件
+*.bmp   binary
+*.png   binary
+*.jpg   binary
+*.exe   binary
+*.zip   binary

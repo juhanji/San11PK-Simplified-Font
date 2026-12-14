@@ -1,0 +1,15 @@
+# 安装脚本运行时产生的文件
+backup/
+安装日志.txt
+
+# 字库 BMP 体积大，走 Release 附件，不入库
+font/*.bmp
+
+# 打包产物
+*.zip
+dist/
+
+# 系统杂物
+Thumbs.db
+desktop.ini
+.DS_Store
